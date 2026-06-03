@@ -3,14 +3,14 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { DualMethod } from "@/components/dual-method";
 import { TwoPhaseMethod } from "@/components/two-phase-method";
-import { Calculator } from "lucide-react";
+import { ArrowLeft, Calculator } from "lucide-react";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-background">
       {/* Header */}
       <header className="border-b border-border bg-card">
-        <div className="container mx-auto px-4 py-6">
+        <div className="container mx-auto px-4 py-6 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="h-10 w-10 rounded-lg bg-primary flex items-center justify-center">
               <Calculator className="h-5 w-5 text-primary-foreground" />
@@ -24,6 +24,14 @@ export default function Home() {
               </p>
             </div>
           </div>
+          <button
+            type="button"
+            onClick={() => window.history.back()}
+            className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-4 py-2 text-sm font-medium text-foreground transition hover:bg-muted"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Volver
+          </button>
         </div>
       </header>
 
